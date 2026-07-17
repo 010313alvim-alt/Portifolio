@@ -1,0 +1,76 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50; /* Azul escuro sóbrio */
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os itens quebrem linha */
+    padding: 20px;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content, .image-area {
+    flex: 1;
+    min-width: 300px; /* Garante que não fiquem pequenos demais */
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.image-area img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;      /* deixa redonda */
+    background: transparent; /* fundo transparente */
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.card ul li{
+    list-style-type: none;
+     padding: 0;
+    margin: 0;
+}
+
+footer a { color: white; font-size: 24px; margin: 0 10px; }
+
+/* Responsividade para telas pequenas */
+@media (max-width: 768px) {
+    .container { flex-direction: column-reverse; }
+    header h1 { font-size: 2rem; }
+}
+
